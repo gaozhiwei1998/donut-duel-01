@@ -1,6 +1,14 @@
 """Entry for make.fun competition u-rainaaprilia-donut-duel-recipes-go-head-to-head-634fb6f7.
 
 Writes one brown-butter donut recipe to /output/entry.txt.
+
+Why this recipe: exact amounts matter because yeast dough punishes
+guessing. Warm milk wakes the yeast without cooking it. A full
+hour of rising builds the flavour that frying alone cannot. The
+second proof is what keeps the rings pillowy instead of dense.
+Hot oil for about a minute a side gives crisp edges before the
+middle dries out. Brown butter in the glaze adds the toffee note
+that makes a plain donut taste like a bakery case.
 """
 import os
 
